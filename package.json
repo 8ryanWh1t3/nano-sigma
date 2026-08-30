@@ -1,0 +1,30 @@
+{
+  "name": "nano-sigma",
+  "version": "0.1.0",
+  "description": "A tiny live statistics dashboard: add data points and watch count, sum, mean, and standard deviation (sigma) update in real time.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "statistics",
+    "sigma",
+    "standard-deviation",
+    "express",
+    "dashboard"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "eslint": "^9.17.0"
+  }
+}

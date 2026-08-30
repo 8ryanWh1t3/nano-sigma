@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>nano-sigma · live statistics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <div class="brand">
+          <span class="sigma">Σ</span>
+          <h1>nano-sigma</h1>
+        </div>
+        <p class="tagline">Add data points and watch the statistics update live.</p>
+      </header>
+
+      <section class="entry" aria-label="Add a data point">
+        <form id="entry-form" autocomplete="off">
+          <input
+            id="value-input"
+            name="value"
+            type="number"
+            step="any"
+            inputmode="decimal"
+            placeholder="Enter a number…"
+            aria-label="Data point value"
+            required
+          />
+          <button type="submit" id="add-btn">Add</button>
+        </form>
+        <p id="error" class="error" role="alert" hidden></p>
+      </section>
+
+      <section class="stats" aria-label="Summary statistics">
+        <div class="stat-card highlight">
+          <span class="stat-label">σ (std&nbsp;dev)</span>
+          <span class="stat-value" id="stat-sigma">0</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Count</span>
+          <span class="stat-value" id="stat-count">0</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Sum</span>
+          <span class="stat-value" id="stat-sum">0</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Mean</span>
+          <span class="stat-value" id="stat-mean">0</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Min</span>
+          <span class="stat-value" id="stat-min">–</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Max</span>
+          <span class="stat-value" id="stat-max">–</span>
+        </div>
+      </section>
+
+      <section class="dataset" aria-label="Data points">
+        <div class="dataset-header">
+          <h2>Data points</h2>
+          <button id="clear-btn" class="ghost" type="button">Clear all</button>
+        </div>
+        <ul id="values-list" class="values"></ul>
+        <p id="empty-state" class="empty">No data yet — add your first number above.</p>
+      </section>
+    </main>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>
