@@ -1,0 +1,17 @@
+{
+  "name": "nano-sigma",
+  "install": "npm install",
+  "terminals": [
+    {
+      "name": "web",
+      "command": "npm run dev",
+      "description": "nano-sigma dev server (Express + static frontend) on http://localhost:3000"
+    }
+  ],
+  "ports": [
+    {
+      "name": "web",
+      "port": 3000
+    }
+  ]
+}
